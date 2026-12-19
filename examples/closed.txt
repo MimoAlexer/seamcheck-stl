@@ -1,0 +1,21 @@
+Seamcheck  /  binary STL  /  CLEAN
+
+Watertight           yes
+Consistent winding   yes
+Consistent normals   yes
+
+Triangles            12  (0 degenerate, 0 duplicate)
+Components           1  (largest 12 triangles)
+Vertices             8  (0 nonmanifold)
+Edges                18  (0 boundary, 0 nonmanifold)
+Winding conflicts    0
+Nonzero attributes   0
+
+Bounds min           [0, 0, 0]
+Bounds max           [1, 1, 1]
+Extent               [1, 1, 1]
+Surface area         6
+
+Stored normals       12 aligned, 0 opposed, 0 skewed
+                     0 missing, 0 nonfinite, 0 unchecked
+                     0 nonunit among directional normals

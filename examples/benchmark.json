@@ -1,0 +1,77 @@
+{
+  "binary": "seamcheck 1.0.0",
+  "system": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "warmups": 1,
+  "repeats": 5,
+  "arguments": [
+    "--json",
+    "--require-clean",
+    "--samples",
+    "0",
+    "<file>"
+  ],
+  "results": [
+    {
+      "subdivisions": 16,
+      "triangles": 3072,
+      "bytes": 153684,
+      "sha256": "44217c0181c22ce3fe80de16e6244cfd3955a146eb0ef86cb18136aa075184c1",
+      "runs_ms": [
+        3.363801,
+        3.325984,
+        3.228927,
+        3.34951,
+        3.444622
+      ],
+      "median_ms": 3.34951,
+      "triangles_per_second": 917149
+    },
+    {
+      "subdivisions": 64,
+      "triangles": 49152,
+      "bytes": 2457684,
+      "sha256": "3c862e099e78b243cf4fe03daba8da92c39898f1af9cfe441c1f582301537767",
+      "runs_ms": [
+        31.215594,
+        30.805215,
+        39.089338,
+        29.956679,
+        30.751465
+      ],
+      "median_ms": 30.805215,
+      "triangles_per_second": 1595574
+    },
+    {
+      "subdivisions": 128,
+      "triangles": 196608,
+      "bytes": 9830484,
+      "sha256": "25a9657a64f1bb7987122654bf8837e31dbadda372ec8484647a82e7cbbdfdd1",
+      "runs_ms": [
+        137.371167,
+        136.137927,
+        120.539429,
+        124.263756,
+        147.725495
+      ],
+      "median_ms": 136.137927,
+      "triangles_per_second": 1444182
+    },
+    {
+      "subdivisions": 256,
+      "triangles": 786432,
+      "bytes": 39321684,
+      "sha256": "5fb5c12029f94775514a91be015c140d9194d12a30aae9545c285058254be0c4",
+      "runs_ms": [
+        537.891062,
+        718.881807,
+        717.828313,
+        586.875517,
+        554.751308
+      ],
+      "median_ms": 586.875517,
+      "triangles_per_second": 1340032
+    }
+  ]
+}
