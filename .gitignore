@@ -1,0 +1,7 @@
+/build/
+/build-*/
+/dist/
+/fixtures/*.stl
+__pycache__/
+*.py[cod]
+.DS_Store
